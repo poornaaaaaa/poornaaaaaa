@@ -67,10 +67,8 @@
 
 <img src="assets/sh-stats.svg" width="100%" alt="github-stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=poornaaaaaa&show_icons=true&hide_border=true&bg_color=0b0c12&title_color=b9a7ff&icon_color=ff7aa8&text_color=9aa0b4&border_radius=22" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poornaaaaaa&layout=compact&hide_border=true&bg_color=0b0c12&title_color=b9a7ff&text_color=9aa0b4&border_radius=22" alt="Top languages" />
 
-<img height="165" src="https://streak-stats.demolab.com?user=poornaaaaaa&hide_border=true&background=0b0c12&ring=b9a7ff&fire=ff7aa8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=b9a7ff&sideLabels=9aa0b4&dates=6b7088&border_radius=22" alt="GitHub streak" />
+<img width="100%" src="https://streak-stats.demolab.com?user=poornaaaaaa&hide_border=true&background=0b0c12&ring=b9a7ff&fire=ff7aa8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=b9a7ff&sideLabels=9aa0b4&dates=6b7088&border_radius=22" alt="GitHub streak" />
 
 <br/>
 
