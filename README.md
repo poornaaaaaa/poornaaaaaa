@@ -72,8 +72,7 @@
 
 <br/>
 
-<img src="assets/sh-snake.svg" width="100%" alt="contribution-snake" />
-
+<img src="https://raw.githubusercontent.com/poornaaaaaa/poornaaaaaa/output/github-snake-dark.svg" alt="Contribution snake" />
 <img src="https://raw.githubusercontent.com/poornaaaaaa/poornaaaaaa/output/snake.svg" alt="Contribution snake" />
 
 <br/>
