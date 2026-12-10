@@ -67,13 +67,13 @@
 
 <img src="assets/sh-stats.svg" width="100%" alt="github-stats" />
 
-
 <img width="100%" src="https://streak-stats.demolab.com?user=poornaaaaaa&hide_border=true&background=0b0c12&ring=b9a7ff&fire=ff7aa8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=b9a7ff&sideLabels=9aa0b4&dates=6b7088&border_radius=22" alt="GitHub streak" />
 
 <br/>
 
+<img src="assets/sh-snake.svg" width="100%" alt="contribution-snake" />
 
-<img src="https://raw.githubusercontent.com/poornaaaaaa/poornaaaaaa/output/snake.svg" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/poornaaaaaa/poornaaaaaa/output/github-snake.svg" alt="Contribution snake" />
 
 <br/>
 
