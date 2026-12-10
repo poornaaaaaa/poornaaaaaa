@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="258" viewBox="0 0 830 258" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#b9a7ff" stop-opacity="0"/><stop offset=".5" stop-color="#b9a7ff" stop-opacity=".16"/><stop offset="1" stop-color="#b9a7ff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#07080d" stop-opacity=".15"/>
+  <stop offset="1" stop-color="#07080d" stop-opacity=".55"/>
+</linearGradient>
+</defs>
+<g transform="translate(0,0)">
+<clipPath id="ccurrently"><rect width="830" height="258" rx="22"/></clipPath>
+<g clip-path="url(#ccurrently)">
+<rect width="830" height="258" fill="#07080d"/>
+<g filter="url(#blur)"><circle cx="90" cy="40" r="100" fill="#3b2a8f" opacity="0.45"><animate attributeName="cx" values="90;186.0;90" dur="8.25s" repeatCount="indefinite"/><animate attributeName="cy" values="40;88.0;40" dur="10.7s" repeatCount="indefinite"/></circle><circle cx="760" cy="238" r="110" fill="#8a1f4a" opacity="0.42"><animate attributeName="cx" values="760;664.0;760" dur="7.700000000000001s" repeatCount="indefinite"/><animate attributeName="cy" values="238;190.0;238" dur="10.0s" repeatCount="indefinite"/></circle><circle cx="420" cy="258" r="80" fill="#1c5f7a" opacity="0.3"><animate attributeName="cx" values="420;468.0;420" dur="9.350000000000001s" repeatCount="indefinite"/><animate attributeName="cy" values="258;210.0;258" dur="12.2s" repeatCount="indefinite"/></circle></g>
+<rect width="830" height="258" fill="url(#shade)"/>
+<rect y="0" width="160" height="258" fill="url(#scan)"><animate attributeName="x" values="-180;850" dur="7s" repeatCount="indefinite"/></rect>
+</g>
+<rect x=".5" y=".5" width="829" height="257" rx="22" fill="none" stroke="#fff" stroke-opacity=".09"/>
+
+<circle cx="32" cy="27" r="5.5" fill="#ff7aa8" opacity=".85"/><circle cx="52" cy="27" r="5.5" fill="#ffcf8a" opacity=".85"/><circle cx="72" cy="27" r="5.5" fill="#7fd4ff" opacity=".85"/>
+<text x="415" y="31" text-anchor="middle" font-size="12" fill="#6b7088" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing="1">currently.log</text>
+<line x1="0" y1="50" x2="830" y2="50" stroke="#fff" stroke-opacity=".07"/>
+<text xml:space="preserve" x="36" y="76" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#b9a7ff">$ </tspan><tspan fill="#c9ccdb">tail -n 5 currently.log</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0000;0.0120;0.93;1" dur="9.2s" repeatCount="indefinite"/></text>
+<text xml:space="preserve" x="36" y="100" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#c9ccdb"></tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0346;0.0466;0.93;1" dur="9.2s" repeatCount="indefinite"/></text>
+<text xml:space="preserve" x="36" y="124" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#ff7aa8">[building]   </tspan><tspan fill="#c9ccdb">QueryCompass, a learning-assisted index advisor for PostgreSQL</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0693;0.0813;0.93;1" dur="9.2s" repeatCount="indefinite"/></text>
+<text xml:space="preserve" x="36" y="148" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#b9a7ff">[learning]   </tspan><tspan fill="#c9ccdb">autonomous agents &amp; robotic systems</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1039;0.1159;0.93;1" dur="9.2s" repeatCount="indefinite"/></text>
+<text xml:space="preserve" x="36" y="172" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#7fd4ff">[exploring]  </tspan><tspan fill="#c9ccdb">LLMs and where they fit into real engineering tools</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1385;0.1505;0.93;1" dur="9.2s" repeatCount="indefinite"/></text>
+<text xml:space="preserve" x="36" y="196" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#ffcf8a">[practicing] </tspan><tspan fill="#c9ccdb">PyTorch and applied machine learning</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1732;0.1852;0.93;1" dur="9.2s" repeatCount="indefinite"/></text>
+<text xml:space="preserve" x="36" y="220" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#7fe0c8">[next]       </tspan><tspan fill="#c9ccdb">more robotics projects, coming soon...</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2078;0.2198;0.93;1" dur="9.2s" repeatCount="indefinite"/></text>
+<rect x="423.8" y="207.5" width="8" height="16.5" fill="#b9a7ff"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

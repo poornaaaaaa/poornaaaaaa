@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="44" viewBox="0 0 830 44" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#b9a7ff" stop-opacity="0"/><stop offset=".5" stop-color="#b9a7ff" stop-opacity=".16"/><stop offset="1" stop-color="#b9a7ff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#07080d" stop-opacity=".15"/>
+  <stop offset="1" stop-color="#07080d" stop-opacity=".55"/>
+</linearGradient>
+</defs>
+
+<circle cx="10" cy="22" r="5" fill="#ff7aa8"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="10" cy="22" r="5" fill="none" stroke="#ff7aa8"><animate attributeName="r" values="5;14;5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="30" y="29" font-size="18" font-weight="600" fill="#fff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">~/about-me</text>
+<defs><linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9a7ff" stop-opacity=".55"/><stop offset="1" stop-color="#b9a7ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="mv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="154" y="21" width="676" height="2" rx="1" fill="url(#ln)"/>
+<rect y="20.5" width="90" height="3" rx="1.5" fill="url(#mv)"><animate attributeName="x" values="154;740" dur="3.2s" repeatCount="indefinite"/></rect>
+
+</svg>

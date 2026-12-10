@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="260" viewBox="0 0 830 260" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#b9a7ff" stop-opacity="0"/><stop offset=".5" stop-color="#b9a7ff" stop-opacity=".16"/><stop offset="1" stop-color="#b9a7ff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#07080d" stop-opacity=".15"/>
+  <stop offset="1" stop-color="#07080d" stop-opacity=".55"/>
+</linearGradient>
+</defs>
+<g transform="translate(0,0)">
+<clipPath id="ch"><rect width="830" height="260" rx="26"/></clipPath>
+<g clip-path="url(#ch)">
+<rect width="830" height="260" fill="#07080d"/>
+<g filter="url(#blur)"><circle cx="140" cy="90" r="120" fill="#1c5f7a" opacity="0.55"><animate attributeName="cx" values="140;260.0;140" dur="8.8s" repeatCount="indefinite"/><animate attributeName="cy" values="90;162.0;90" dur="11.4s" repeatCount="indefinite"/></circle><circle cx="430" cy="40" r="130" fill="#3b2a8f" opacity="0.6"><animate attributeName="cx" values="430;286.0;430" dur="9.9s" repeatCount="indefinite"/><animate attributeName="cy" values="40;136.0;40" dur="12.9s" repeatCount="indefinite"/></circle><circle cx="720" cy="200" r="130" fill="#8a1f4a" opacity="0.55"><animate attributeName="cx" values="720;624.0;720" dur="8.25s" repeatCount="indefinite"/><animate attributeName="cy" values="200;128.0;200" dur="10.7s" repeatCount="indefinite"/></circle></g>
+<rect width="830" height="260" fill="url(#shade)"/>
+<rect y="0" width="160" height="260" fill="url(#scan)"><animate attributeName="x" values="-180;850" dur="7s" repeatCount="indefinite"/></rect>
+</g>
+<rect x=".5" y=".5" width="829" height="259" rx="26" fill="none" stroke="#fff" stroke-opacity=".09"/>
+
+<circle cx="415" cy="130" r="150" fill="none" stroke="#fff" stroke-opacity=".05"/>
+<circle cx="415" cy="130" r="105" fill="none" stroke="#fff" stroke-opacity=".04" stroke-dasharray="2 8">
+  <animateTransform attributeName="transform" type="rotate" from="0 415 130" to="360 415 130" dur="90s" repeatCount="indefinite"/>
+</circle>
+<g>
+<animate attributeName="opacity" from="0" to="1" dur="1.4s" fill="freeze"/>
+<text x="415" y="128" text-anchor="middle" font-size="46" font-weight="700" fill="#fff" letter-spacing="-1.2">Poorna Pradeepkumar</text>
+<text x="415" y="166" text-anchor="middle" font-size="12" fill="#8b90a3" letter-spacing="7">AI · ROBOTICS · LLMS</text>
+<rect x="220.6" y="196" width="136.5" height="26" rx="13.0" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/><text x="288.9" y="212.8" text-anchor="middle" font-size="11" fill="#a9aec2">autonomous agents</text><rect x="369.1" y="196" width="130.1" height="26" rx="13.0" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/><text x="434.1" y="212.8" text-anchor="middle" font-size="11" fill="#a9aec2">machine learning</text><rect x="511.2" y="196" width="98.2" height="26" rx="13.0" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/><text x="560.3" y="212.8" text-anchor="middle" font-size="11" fill="#a9aec2">llm systems</text>
+</g>
+
+</g>
+</svg>
